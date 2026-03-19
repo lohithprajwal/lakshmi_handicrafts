@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshmi Handicrafts | Mysore Artisans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Outfit:wght@300;400;600&display=swap');
+        :root { --gold: #C5A059; }
+        body { font-family: 'Outfit', sans-serif; background-color: #fcfbf7; scroll-behavior: smooth; overflow-x: hidden; }
+        h1, h2, h3, .brand-font { font-family: 'Cinzel', serif; }
+
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.pexels.com/photos/172289/pexels-photo-172289.jpeg?auto=compress&cs=tinysrgb&w=1920');
+            background-attachment: fixed; background-size: cover; background-position: center; background-color: #1a1a1a;
+        }
+
+        .gold-text { color: var(--gold); }
+        .bg-gold { background-color: var(--gold); }
+        
+        .fab-container { position: fixed; bottom: 30px; right: 30px; z-index: 1000; display: flex; flex-direction: column; gap: 15px; }
+        .fab-btn { width: 60px; height: 60px; border-radius: 50px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; box-shadow: 2px 5px 15px rgba(0,0,0,0.3); transition: 0.3s; }
+        .bg-whatsapp { background-color: #25d366; }
+        .bg-call { background-color: #1a1a1a; border: 2px solid var(--gold); }
+
+        .admin-controls { display: none !important; }
+        .is-admin .admin-controls { display: block !important; }
+
+        .spec-card { background-color: #1a1a1a; height: 380px; border-radius: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2.5rem; text-align: center; transition: all 0.4s ease; border-b-4 border-transparent; }
+        .spec-card:hover { border-color: var(--gold); transform: translateY(-10px); background-color: #222; }
+        
+        .loader { border: 3px solid #f3f3f3; border-top: 3px solid var(--gold); border-radius: 50%; width: 20px; height: 20px; animation: spin 1s linear infinite; display: inline-block; vertical-align: middle; margin-right: 10px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <div class="fab-container">
+        <a href="tel:+919342111406" class="fab-btn bg-call"><i class="fas fa-phone-alt text-[#C5A059]"></i></a>
+        <a href="https://wa.me/919342111406" class="fab-btn bg-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-md py-4 px-8 flex justify-between items-center">
+        <div class="flex flex-col">
+            <span class="brand-font text-2xl leading-none">LAKSHMI</span>
+            <span class="text-[10px] tracking-[0.4em] uppercase gold-text font-bold">Handicrafts Mysore</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-xs uppercase font-bold tracking-widest text-stone-500">
+            <a href="#specialization" class="hover:gold-text">Expertise</a>
+            <a href="#gallery" class="hover:gold-text">Gallery</a>
+            <a href="#contact" class="hover:gold-text">Visit Us</a>
+        </div>
+    </nav>
+
+    <section class="h-screen hero-section flex items-center justify-center text-center text-white px-6">
+        <div class="reveal">
+            <p class="gold-text tracking-[0.5em] uppercase text-xs mb-4 font-bold">Est. 2000 | Metagalli, Mysore</p>
+            <h1 class="text-5xl md:text-8xl mb-6">Royal <br> <span class="gold-text">Heritage</span></h1>
+            <div class="flex flex-col md:flex-row gap-4 justify-center mt-10">
+                <a href="#gallery" class="bg-gold text-white px-10 py-4 rounded font-bold tracking-widest shadow-xl">VIEW PROJECTS</a>
+                <a href="https://www.google.com/maps/place/12%2220'38.0%22N+76%2238'29.7%22E" target="_blank" class="border border-white/40 backdrop-blur-md px-10 py-4 rounded font-bold tracking-widest hover:bg-white hover:text-black transition uppercase">STORE LOCATION</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="specialization" class="py-24 px-8 bg-white">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-4xl text-stone-900 mb-4 uppercase tracking-widest">Our Expertise</h2>
+            <div class="w-20 h-1 bg-[#C5A059] mx-auto mb-6"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            <div class="spec-card shadow-2xl group">
+                <i class="fas fa-hammer text-5xl text-[#C5A059] mb-6 opacity-70 group-hover:opacity-100 transition"></i>
+                <h3 class="text-white text-xl mb-4 brand-font tracking-widest">Wooden Carvings</h3>
+                <p class="text-stone-400 text-sm">Specialized Mysore Teak and Rosewood temple shrines, doors, and relief wall art.</p>
+            </div>
+            <div class="spec-card shadow-2xl group">
+                <i class="fas fa-chair text-5xl text-[#C5A059] mb-6 opacity-70 group-hover:opacity-100 transition"></i>
+                <h3 class="text-white text-xl mb-4 brand-font tracking-widest">Luxury Furniture</h3>
+                <p class="text-stone-400 text-sm">Hand-finished royal sofas, majestic dining sets, and bespoke furniture crafted for generations.</p>
+            </div>
+            <div class="spec-card shadow-2xl group">
+                <i class="fas fa-monument text-5xl text-[#C5A059] mb-6 opacity-70 group-hover:opacity-100 transition"></i>
+                <h3 class="text-white text-xl mb-4 brand-font tracking-widest">Stone Sculpture</h3>
+                <p class="text-stone-400 text-sm">Masterful granite and marble idols, temple architecture, and fine garden ornaments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-stone-900 text-white px-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-end mb-16">
+            <div>
+                <h2 class="text-4xl uppercase tracking-widest">Work Gallery</h2>
+                <p class="text-stone-500 text-sm mt-2">Authentic Handicrafts from Metagalli</p>
+            </div>
+            <button onclick="adminLogin()" class="text-[10px] border border-stone-800 px-4 py-1 text-stone-600 hover:text-white transition uppercase">Owner Login</button>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-7xl mx-auto"></div>
+
+        <div id="view-more-container" class="mt-12 text-center hidden">
+            <button onclick="expandGallery()" class="border border-[#C5A059] text-white px-8 py-3 rounded tracking-widest text-xs font-bold hover:bg-white hover:text-black transition uppercase">
+                + View More Designs
+            </button>
+        </div>
+
+        <div class="admin-controls mt-12 text-center">
+            <button id="upload-btn" onclick="addProject()" class="bg-gold text-white px-12 py-4 rounded font-bold shadow-lg hover:bg-yellow-600 transition tracking-widest uppercase">
+                + Upload Photo
+            </button>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-8 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-4xl mb-10 uppercase tracking-widest text-stone-900">Visit Our Store</h2>
+                <div class="space-y-6 mb-10">
+                    <p class="text-stone-600 flex gap-4"><i class="fas fa-map-marker-alt text-[#C5A059]"></i> Near FCI Godown, Karakushala Nagar, Metagalli, Mysore - 570016</p>
+                    <p class="text-stone-600 flex gap-4"><i class="fas fa-phone-alt text-[#C5A059]"></i> +91 93421 11406</p>
+                    <p class="text-stone-600 flex gap-4"><i class="fas fa-envelope text-[#C5A059]"></i> nsuresh68302@gmail.com</p>
+                </div>
+                <a href="https://www.google.com/maps/place/12%2220'38.0%22N+76%2238'29.7%22E" target="_blank" class="inline-block bg-stone-900 text-white px-10 py-4 rounded font-bold tracking-widest uppercase hover:bg-stone-700 transition">Directions</a>
+            </div>
+            <div class="h-80 rounded-2xl overflow-hidden shadow-2xl border border-stone-100">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3897.4334316668735!2d76.63891467506684!3d12.343888887915525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDIwJzM4LjAiTiA3NsKwMzgnMjkuNyJF!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-black text-stone-600 text-center text-[10px] tracking-[0.5em] uppercase">Lakshmi Handicrafts Mysore © 2026</footer>
+
+    <script>
+        ScrollReveal().reveal('.reveal', { delay: 300, distance: '50px', duration: 1000 });
+
+        const SHEETDB_URL = 'https://sheetdb.io/api/v1/lj70ng0plbby7';
+        const CLOUD_NAME = 'dqdgn06em';
+        const UPLOAD_PRESET = 'lakshmi';
+        let allPhotos = [];
+
+        window.onload = () => {
+            fetch(SHEETDB_URL).then(res => res.json()).then(data => {
+                allPhotos = Array.isArray(data) ? data.reverse() : [];
+                renderGallery();
+            });
+        };
+
+        function renderGallery(limit = 4) {
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = '';
+            const toShow = allPhotos.slice(0, limit);
+            toShow.forEach(item => displayPhoto(item.url));
+
+            const btn = document.getElementById('view-more-container');
+            if (allPhotos.length > 4 && limit === 4) { btn.classList.remove('hidden'); } 
+            else { btn.classList.add('hidden'); }
+        }
+
+        function expandGallery() { renderGallery(allPhotos.length); }
+
+        function adminLogin() {
+            if(prompt("Owner Access PIN:") === "6614") {
+                document.body.classList.add('is-admin');
+                alert("Owner Dashboard Enabled.");
+            }
+        }
+
+        async function addProject() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = async (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                const btn = document.getElementById('upload-btn');
+                btn.innerHTML = `<span class="loader"></span> UPLOADING...`;
+                btn.disabled = true;
+
+                const formData = new FormData();
+                formData.append('file', file);
+                formData.append('upload_preset', UPLOAD_PRESET);
+
+                try {
+                    const cRes = await fetch(`https://api.cloudinary.com/v1_1/${CLOUD_NAME}/image/upload`, { method: 'POST', body: formData });
+                    const cData = await cRes.json();
+                    const imgUrl = cData.secure_url;
+
+                    await fetch(SHEETDB_URL, {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify({ "data": [{ "url": imgUrl }] })
+                    });
+
+                    allPhotos.unshift({ url: imgUrl });
+                    renderGallery();
+                    alert("Gallery Updated!");
+                } catch (err) { alert("Upload failed."); }
+                
+                btn.innerHTML = "+ Upload Photo";
+                btn.disabled = false;
+            };
+            input.click();
+        }
+
+        function displayPhoto(url) {
+            const grid = document.getElementById('gallery-grid');
+            const div = document.createElement('div');
+            div.className = "h-64 rounded-lg overflow-hidden relative group shadow-md bg-stone-800";
+            div.innerHTML = `
+                <img src="${url}" class="w-full h-full object-cover">
+                <div class="admin-controls absolute top-2 right-2">
+                    <button onclick="deletePhoto(this, '${url}')" class="bg-red-600 p-2 rounded-full text-[10px] text-white shadow-lg">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>`;
+            grid.appendChild(div);
+        }
+
+        async function deletePhoto(btn, url) {
+            if(confirm("Delete this photo permanently?")) {
+                try {
+                    const response = await fetch(`${SHEETDB_URL}/url/${encodeURIComponent(url)}`, { method: 'DELETE' });
+                    if(response.ok) {
+                        allPhotos = allPhotos.filter(p => p.url !== url);
+                        renderGallery();
+                    }
+                } catch (err) { alert("Deletion failed. Check SheetDB settings."); }
+            }
+        }
+    </script>
+</body>
+</html>
